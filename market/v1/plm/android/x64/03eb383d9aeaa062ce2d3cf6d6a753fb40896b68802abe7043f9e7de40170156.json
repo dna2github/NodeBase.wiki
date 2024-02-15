@@ -1,0 +1,6 @@
+{
+   "name": "node",
+   "version": "v14.15.4",
+   "source": "https://raw.githubusercontent.com/wiki/dna2github/NodeBase/quick/platform/x86_64/node-14.15.4.zip",
+   "executable": ["node-14.15.4", "node-14.15.4.bin"]
+}
