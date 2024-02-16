@@ -1,0 +1,6 @@
+{
+   "name": "node",
+   "version": "v14.15.4",
+   "source": "https://raw.githubusercontent.com/wiki/dna2github/NodeBase/quick/platform/arm/node-14.15.4",
+   "executable": ["node-14.15.4"]
+}
