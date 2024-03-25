@@ -1,0 +1,9 @@
+{
+   "name": "file_transfer",
+   "version": "1.0",
+   "source": "https://raw.githubusercontent.com/wiki/dna2github/NodeBase/quick/app/node/file-transfer.zip",
+   "type": "web.server",
+   "argRequire": [{ "help": "folder path", "default": "." }],
+   "envRequire": [],
+   "entryPoint": ["index.js"]
+}
